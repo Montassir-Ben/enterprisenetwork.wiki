@@ -1,0 +1,68 @@
+## GNS3 configuration
+
+### How to add internet connection
+You can use Nat or Cloud, to use cloud you need to add a new NIC in GNS3 VM.
+Difference between Cloud and Nat : Nat one way connection, cloud can connect physical devices.
+
+### How to setup cloud
+Turn off windows firewall, Add new NIC to gns3vm and connect to it
+
+## Campus network
+
+2. Dhcp ip helper
+Using the ip helper-address command sets up a DHCP relay. DHCP only works on the LAN to which it is connected because it uses broadcast, which cannot cross a router. To remedy that situation, DHCP relay was created. It gives DHCP an option so that a router intercepts the DHCP client's broadcast request, creates a unicast request to the DHCP server on a different LAN, and the DHCP server can give a unicast response to the router based on the DHCP option, that then passes on the DHCP response to the requesting DHCP client.
+
+
+3. Using a vrrp master for each vlan helps load balancing traffic.
+Vrrp can’t load balance between devices in single vlan
+
+
+4. IP plan
+10.0.0.0 /24 p2p connections
+10.1.1.0 /24 management 
+
+
+5. Management vlan
+We are dedicating a new vlan for management, because its recommended to not use vlan1 or data vlans for management.
+
+Switch# configure terminal
+Switch(config)# vlan 100
+Switch(config-vlan)# name Management
+Switch(config-vlan)# exit
+Switch(config)# interface vlan 100
+Switch(config-if)# ip address 10.1.1.9 255.255.255.252
+Switch(config-if)# no shutdown
+Switch(config-if)# exit
+Switch(config)# ip default-gateway 10.1.1.10
+Switch(config)# ip name-server 172.16.50.1
+Switch(config)# end
+Switch# copy running-config startup-config
+
+Do allowed vlan in all trunk interfaces
+
+6. Ospf default route
+# Configure the default static route
+ip route 0.0.0.0 0.0.0.0 <next-hop IP address>
+
+# Configure OSPF to advertise the default route
+router ospf <process-id>
+default-information originate
+
+## Data center
+
+In the data center we have a server that provides administration services that are DNS, DHCP, Active directory and Radius.
+
+### DNS
+### DHCP
+### Active Directory
+### Radius
+
+## Data center server configuration
+
+1. Computer Name
+2. Interfaces Bonding
+3. AD
+4. DNS
+5. DHCP
+6. DHCP Test
+7. Radius
