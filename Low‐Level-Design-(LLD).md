@@ -68,7 +68,9 @@ In the data center we have a server that provides administration services that a
 ![4](https://github.com/Montassir-Ben/enterprisenetwork/assets/110716017/c51ae37e-8a32-4cb5-8505-fdd704d73f17)
 ![5](https://github.com/Montassir-Ben/enterprisenetwork/assets/110716017/9938e0e5-c706-42de-96ad-b9994ad9cdf3)
 ![67](https://github.com/Montassir-Ben/enterprisenetwork/assets/110716017/69b93c97-d901-4bcf-afd6-dae46701850b)
+
 ### Installing Active Directory
+
 1. In server management click add roles and features
 ![1](https://github.com/Montassir-Ben/enterprisenetwork/assets/110716017/38d14ef5-2628-4e6a-9d78-0dfa7ff69b26)
 
