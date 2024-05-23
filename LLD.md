@@ -1,13 +1,13 @@
-## GNS3 configuration
+# GNS3 configuration
 
-### How to add internet connection
+## How to add internet connection
 You can use Nat or Cloud, to use cloud you need to add a new NIC in GNS3 VM.
 Difference between Cloud and Nat : Nat one way connection, cloud can connect physical devices.
 
-### How to setup cloud
+## How to setup cloud
 Turn off windows firewall, Add new NIC to gns3vm and connect to it
 
-## Campus network
+# Campus network
 
 2. Dhcp ip helper
 Using the ip helper-address command sets up a DHCP relay. DHCP only works on the LAN to which it is connected because it uses broadcast, which cannot cross a router. To remedy that situation, DHCP relay was created. It gives DHCP an option so that a router intercepts the DHCP client's broadcast request, creates a unicast request to the DHCP server on a different LAN, and the DHCP server can give a unicast response to the router based on the DHCP option, that then passes on the DHCP response to the requesting DHCP client.
@@ -44,25 +44,25 @@ Do allowed vlan in all trunk interfaces
 # Configure the default static route
 ip route 0.0.0.0 0.0.0.0 <next-hop IP address>
 
-# Configure OSPF to advertise the default route
+Configure OSPF to advertise the default route
 router ospf <process-id>
 default-information originate
 
-## Data center
+# Data center
 
 In the data center we have a server that provides administration services that are DNS, DHCP, Active directory and Radius.
 
-### DNS
-### DHCP
-### Active Directory
-### Radius
+* DNS
+* DHCP
+* Active Directory
+* Radius
 
 ## Data center server configuration
 
-1. Computer Name
-2. Interfaces Bonding
-3. AD
-4. DNS
-5. DHCP
-6. DHCP Test
-7. Radius
+### Computer Name
+### Interfaces Bonding
+### AD
+### DNS
+### DHCP
+### DHCP Test
+### Radius
