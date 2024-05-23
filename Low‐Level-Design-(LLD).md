@@ -1,19 +1,19 @@
-# GNS3 configuration
+# GNS3 preparation
 
-## How to add internet connection
-You can use Nat or Cloud, to use cloud you need to add a new NIC in GNS3 VM.
-Difference between Cloud and Nat : Nat one way connection, cloud can connect physical devices.
+## Internet setup
+To connect the topology to internet we can use Nat or Cloud nodes in GNS3, to use cloud you need to add a new NIC in GNS3 VM.
+The difference between Cloud and Nat : Nat node will provide you with a one way connection not like the cloud node that enables you to connect the topology to physical devices.
 
-## How to setup cloud
-Turn off windows firewall, Add new NIC to gns3vm and connect to it
+## setup cloud
+Turn off windows firewall, Add new NIC to gns3vm and connect the topology to the cloud node to the new interface that you added.
 
 # Campus network
 
-2. Dhcp ip helper
+Dhcp ip helper
 Using the ip helper-address command sets up a DHCP relay. DHCP only works on the LAN to which it is connected because it uses broadcast, which cannot cross a router. To remedy that situation, DHCP relay was created. It gives DHCP an option so that a router intercepts the DHCP client's broadcast request, creates a unicast request to the DHCP server on a different LAN, and the DHCP server can give a unicast response to the router based on the DHCP option, that then passes on the DHCP response to the requesting DHCP client.
 
 
-3. Using a vrrp master for each vlan helps load balancing traffic.
+Using a vrrp master for each vlan helps load balancing traffic.
 Vrrp can’t load balance between devices in single vlan
 
 
@@ -60,6 +60,7 @@ In the data center we have a server that provides administration services that a
 ## Data center server configuration
 
 ### Computer Name
+![1](https://github.com/Montassir-Ben/enterprisenetwork/assets/110716017/e6f213ee-5ea5-4a76-8dc6-9aee217ab81b)
 ### Interfaces Bonding
 ### AD
 ### DNS
