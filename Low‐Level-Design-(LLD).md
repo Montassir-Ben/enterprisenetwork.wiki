@@ -59,11 +59,10 @@ In the data center we have a server that provides administration services that a
 
 ## Data center server configuration
 
-### Computer Name
-![1](https://github.com/Montassir-Ben/enterprisenetwork/assets/110716017/e6f213ee-5ea5-4a76-8dc6-9aee217ab81b)
-### Interfaces Bonding
-### AD
-### DNS
-### DHCP
-### DHCP Test
-### Radius
+1. ### Computer Name
+1. ### Interfaces Bonding
+1. ### AD
+1. ### DNS
+1. ### DHCP
+1. ### DHCP Test
+1. ### Radius
