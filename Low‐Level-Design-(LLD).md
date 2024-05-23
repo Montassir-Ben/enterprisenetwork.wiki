@@ -59,10 +59,42 @@ In the data center we have a server that provides administration services that a
 
 ## Data center server configuration
 
-1. ### Computer Name
-1. ### Interfaces Bonding
-1. ### AD
-1. ### DNS
-1. ### DHCP
-1. ### DHCP Test
-1. ### Radius
+### Computer Name
+![1](https://github.com/Montassir-Ben/enterprisenetwork/assets/110716017/819aa23e-6da4-42b6-8b73-fd088929b319)
+### Interfaces Bonding
+![1](https://github.com/Montassir-Ben/enterprisenetwork/assets/110716017/817ccde7-5768-41dc-ab07-59cd4c9bc49b)
+![2](https://github.com/Montassir-Ben/enterprisenetwork/assets/110716017/07434a82-0494-4320-981f-2b874cfc19de)
+![3](https://github.com/Montassir-Ben/enterprisenetwork/assets/110716017/48ed2150-5442-4093-bd2a-582bced2f042)
+![4](https://github.com/Montassir-Ben/enterprisenetwork/assets/110716017/c51ae37e-8a32-4cb5-8505-fdd704d73f17)
+![5](https://github.com/Montassir-Ben/enterprisenetwork/assets/110716017/9938e0e5-c706-42de-96ad-b9994ad9cdf3)
+![67](https://github.com/Montassir-Ben/enterprisenetwork/assets/110716017/69b93c97-d901-4bcf-afd6-dae46701850b)
+### AD
+![1](https://github.com/Montassir-Ben/enterprisenetwork/assets/110716017/38d14ef5-2628-4e6a-9d78-0dfa7ff69b26)
+![2](https://github.com/Montassir-Ben/enterprisenetwork/assets/110716017/e3765150-5bbb-4c52-8402-e88a285ed214)
+![3](https://github.com/Montassir-Ben/enterprisenetwork/assets/110716017/ba6c6922-7ae5-4c9a-a86a-ae29a4f510e2)
+![4](https://github.com/Montassir-Ben/enterprisenetwork/assets/110716017/6d71a5c6-2262-458a-930c-b444ddc46dcc)
+![5  In Roles select Active Directory Domain Services, Add Features and Next](https://github.com/Montassir-Ben/enterprisenetwork/assets/110716017/d09e2730-7c20-488a-a79b-86d3c78ade00)
+5. In Roles select Active Directory Domain Services, Add Features and Next
+![6](https://github.com/Montassir-Ben/enterprisenetwork/assets/110716017/e26e1200-788a-4482-9e14-d56b977801fe)
+![7](https://github.com/Montassir-Ben/enterprisenetwork/assets/110716017/a9c72991-5655-4800-8e1b-f4216352c1c7)
+![8](https://github.com/Montassir-Ben/enterprisenetwork/assets/110716017/7320bda8-890c-4d4d-95b0-60baf7fb9277)
+![9](https://github.com/Montassir-Ben/enterprisenetwork/assets/110716017/342c4321-ef49-4b5c-9fa6-3e119b533257)
+![10  Promote this server to a Domain Controller](https://github.com/Montassir-Ben/enterprisenetwork/assets/110716017/c8d8966b-38f5-426d-88d1-d70e5cd4521f)
+10. Promote this server to a Domain Controller
+![11  Deployment Configuration](https://github.com/Montassir-Ben/enterprisenetwork/assets/110716017/15215b74-283e-465b-aa07-959445e56a9f)
+11. Deployment Configuration
+![12](https://github.com/Montassir-Ben/enterprisenetwork/assets/110716017/8c345663-3346-40e5-ae03-c8c092a1c8ea)
+![13](https://github.com/Montassir-Ben/enterprisenetwork/assets/110716017/e87e5045-5754-4893-8c7a-d5acf66ab089)
+![14](https://github.com/Montassir-Ben/enterprisenetwork/assets/110716017/397d3927-6034-4f21-b12d-483e58e8d0f9)
+![15](https://github.com/Montassir-Ben/enterprisenetwork/assets/110716017/6a1914fa-713e-4a78-8d56-9814c4dc0c24)
+![16](https://github.com/Montassir-Ben/enterprisenetwork/assets/110716017/51139e80-ef2d-4db1-9e7a-4a353e649558)
+![17](https://github.com/Montassir-Ben/enterprisenetwork/assets/110716017/0eece9f6-6164-4b94-b31d-5375b78952eb)
+![18  A restart is needed](https://github.com/Montassir-Ben/enterprisenetwork/assets/110716017/80479a7d-e716-4f38-8f07-be891d79ee03)
+18. A restart is needed
+![19](https://github.com/Montassir-Ben/enterprisenetwork/assets/110716017/d64f6286-630b-47a0-a52a-b6e2d5c76391)
+![20](https://github.com/Montassir-Ben/enterprisenetwork/assets/110716017/c66b1a26-5239-470b-b0a4-702cf449ce00)
+
+### DNS
+### DHCP
+### DHCP Test
+### Radius
